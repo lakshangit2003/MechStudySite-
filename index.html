@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MechStudy | Mechanical Engineering Study Resources</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#home">Mech<span>Study</span></a>
+    <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <ul id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#notes">Notes</a></li>
+      <li><a href="#formulas">Formulas</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Mechanical engineering, explained clearly</h1>
+      <p>Free notes and formulas for students anywhere in the world.</p>
+      <form id="search" role="search">
+        <input id="q" type="search" placeholder="Try “entropy” or “Bernoulli”" aria-label="Search subjects, notes and formulas">
+        <button>Search</button>
+      </form>
+      <p id="status" role="status"></p>
+    </div>
+  </section>
+
+  <section id="subjects" class="wrap">
+    <h2>Subjects</h2>
+    <div class="grid">
+      <article class="item"><h3>Thermodynamics</h3><p>Energy, heat, work and the laws that govern them.</p><small>Laws, entropy, power cycles</small></article>
+      <article class="item"><h3>Fluid Mechanics</h3><p>How liquids and gases behave at rest and in motion.</p><small>Statics, Bernoulli, pipe flow</small></article>
+      <article class="item"><h3>Engineering Mechanics</h3><p>Forces and motion in bodies and structures.</p><small>Equilibrium, friction, dynamics</small></article>
+      <article class="item"><h3>Manufacturing Technology</h3><p>The processes that turn materials into parts.</p><small>Casting, welding, machining</small></article>
+      <article class="item"><h3>HVAC and Refrigeration</h3><p>Heating, cooling and indoor air quality.</p><small>Refrigeration cycle, psychrometry, COP</small></article>
+      <article class="item"><h3>Heat Transfer</h3><p>How thermal energy moves from hot to cold.</p><small>Conduction, convection, radiation</small></article>
+    </div>
+  </section>
+
+  <section id="notes" class="wrap">
+    <h2>Latest engineering notes</h2>
+    <details class="item"><summary>First law of thermodynamics</summary><p>Energy is conserved. For a closed system, ΔU = Q − W, where Q is heat added to the system and W is work done by it.</p></details>
+    <details class="item"><summary>Laminar and turbulent flow</summary><p>In a round pipe, flow is usually laminar below a Reynolds number of about 2300 and fully turbulent above about 4000, with a transition region between.</p></details>
+    <details class="item"><summary>Free body diagrams</summary><p>Isolate one body, draw every external force and moment acting on it, choose axes, then apply the equilibrium equations.</p></details>
+    <details class="item"><summary>Vapour compression refrigeration cycle</summary><p>The refrigerant passes through a compressor, condenser, expansion valve and evaporator. It absorbs heat in the evaporator and rejects it in the condenser.</p></details>
+  </section>
+
+  <section id="formulas" class="wrap">
+    <h2>Popular engineering formulas</h2>
+    <div class="grid">
+      <div class="item formula"><h3>Ideal gas law</h3><code>PV = nRT</code><p>Pressure, volume, moles, gas constant, absolute temperature.</p></div>
+      <div class="item formula"><h3>Bernoulli equation</h3><code>p + ½ρv² + ρgz = constant</code><p>Steady, incompressible, frictionless flow along a streamline.</p></div>
+      <div class="item formula"><h3>Reynolds number</h3><code>Re = ρvD / μ</code><p>Density, velocity, diameter, dynamic viscosity.</p></div>
+      <div class="item formula"><h3>Fourier’s law of conduction</h3><code>q = −kA (dT/dx)</code><p>Heat rate, conductivity, area, temperature gradient.</p></div>
+      <div class="item formula"><h3>Newton’s second law</h3><code>F = ma</code><p>Net force equals mass times acceleration (constant mass).</p></div>
+      <div class="item formula"><h3>Refrigeration COP</h3><code>COP = Q<sub>L</sub> / W<sub>in</sub></code><p>Cooling effect divided by work input.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong class="logo">Mech<span>Study</span></strong>
+    <p>Mechanical engineering study resources for students worldwide.</p>
+    <p><a href="#subjects">Subjects</a> <a href="#notes">Notes</a> <a href="#formulas">Formulas</a></p>
+    <p>© <span id="year"></span> MechStudy. For study use; check values against your course textbook.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
